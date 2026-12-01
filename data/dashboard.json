@@ -20,15 +20,15 @@
     "cta": "VOTE VOTE VOTE"
   },
   "gas": {
-    "value": 3.642,
-    "asOf": "2026-11-23",
+    "value": 3.505,
+    "asOf": "2026-11-30",
     "id": "gas",
     "source": "EIA weekly U.S. regular gasoline retail price",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
     "dataset": "EIA API v2 petroleum/pri/gnd, series EMM_EPMR_PTE_NUS_DPG",
     "units": "USD per gallon",
     "frequency": "weekly (EIA publishes Monday afternoon ET; Tuesday after federal holidays)",
-    "retrievedAt": "2026-11-24T18:12:29.696Z",
+    "retrievedAt": "2026-12-01T23:01:53.890Z",
     "stale": false
   },
   "inflation": {
@@ -47,18 +47,18 @@
     "stale": true
   },
   "debt": {
-    "value": 40822875319521.59,
-    "asOf": "2026-11-27",
-    "debtHeldByPublic": 33000473233647.08,
-    "intragovernmentalHoldings": 7822402085874.51,
+    "value": 40906043927527.08,
+    "asOf": "2026-11-30",
+    "debtHeldByPublic": 33083222601776.69,
+    "intragovernmentalHoldings": 7822821325750.39,
     "id": "debt",
     "source": "U.S. Treasury “Debt to the Penny”",
     "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
     "dataset": "FiscalData v2/accounting/od/debt_to_penny, field tot_pub_debt_out_amt",
     "units": "USD",
     "frequency": "daily on business days (each record is published the next business day)",
-    "retrievedAt": "2026-12-01T04:08:03.832Z",
+    "retrievedAt": "2026-12-01T23:01:53.890Z",
     "stale": false
   },
-  "updatedAt": "2026-12-01T04:08:03.832Z"
+  "updatedAt": "2026-12-01T23:01:53.890Z"
 }
