@@ -47,18 +47,18 @@
     "stale": true
   },
   "debt": {
-    "value": 40826839250853.76,
-    "asOf": "2026-12-07",
-    "debtHeldByPublic": 33054156790911.22,
-    "intragovernmentalHoldings": 7772682459942.54,
+    "value": 40826500329547.18,
+    "asOf": "2026-12-08",
+    "debtHeldByPublic": 33040067186826.02,
+    "intragovernmentalHoldings": 7786433142721.16,
     "id": "debt",
     "source": "U.S. Treasury “Debt to the Penny”",
     "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
     "dataset": "FiscalData v2/accounting/od/debt_to_penny, field tot_pub_debt_out_amt",
     "units": "USD",
     "frequency": "daily on business days (each record is published the next business day)",
-    "retrievedAt": "2026-12-09T04:41:26.105Z",
+    "retrievedAt": "2026-12-10T08:11:50.804Z",
     "stale": false
   },
-  "updatedAt": "2026-12-09T04:41:26.105Z"
+  "updatedAt": "2026-12-10T08:11:50.804Z"
 }
