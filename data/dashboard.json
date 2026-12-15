@@ -20,15 +20,15 @@
     "cta": "VOTE VOTE VOTE"
   },
   "gas": {
-    "value": 3.464,
-    "asOf": "2026-12-07",
+    "value": 3.393,
+    "asOf": "2026-12-14",
     "id": "gas",
     "source": "EIA weekly U.S. regular gasoline retail price",
     "url": "https://www.eia.gov/petroleum/gasdiesel/",
     "dataset": "EIA API v2 petroleum/pri/gnd, series EMM_EPMR_PTE_NUS_DPG",
     "units": "USD per gallon",
     "frequency": "weekly (EIA publishes Monday afternoon ET; Tuesday after federal holidays)",
-    "retrievedAt": "2026-12-08T19:44:23.896Z",
+    "retrievedAt": "2026-12-15T16:59:19.552Z",
     "stale": false
   },
   "inflation": {
@@ -60,5 +60,5 @@
     "retrievedAt": "2026-12-14T23:19:50.977Z",
     "stale": false
   },
-  "updatedAt": "2026-12-14T23:19:50.977Z"
+  "updatedAt": "2026-12-15T16:59:19.552Z"
 }
