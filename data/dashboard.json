@@ -33,18 +33,18 @@
   },
   "inflation": {
     "value": 3.7,
-    "period": "September 2026",
-    "index": 336.94,
-    "indexYearAgo": 324.8,
+    "period": "November 2026",
+    "index": 336.04,
+    "indexYearAgo": 324.122,
     "id": "inflation",
     "source": "BLS CPI-U All Items, 12 months",
     "url": "https://www.bls.gov/cpi/",
     "dataset": "BLS series CUUR0000SA0 (CPI-U, U.S. city average, all items, not seasonally adjusted)",
     "units": "percent change from same month one year earlier",
     "frequency": "monthly (BLS release schedule: https://www.bls.gov/schedule/news_release/cpi.htm)",
-    "retrievedAt": "2026-11-01T16:16:39.058Z",
-    "checkedAt": "2026-11-01T16:16:39.058Z",
-    "stale": true
+    "retrievedAt": "2026-12-17T14:15:44.749Z",
+    "checkedAt": "2026-12-17T14:15:44.749Z",
+    "stale": false
   },
   "debt": {
     "value": 40888775757971.03,
@@ -60,5 +60,5 @@
     "retrievedAt": "2026-12-17T00:52:17.474Z",
     "stale": false
   },
-  "updatedAt": "2026-12-17T00:52:17.474Z"
+  "updatedAt": "2026-12-17T14:15:44.749Z"
 }
